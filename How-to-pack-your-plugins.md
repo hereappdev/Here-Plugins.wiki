@@ -1,11 +1,11 @@
 # How to pack your plugins
 
-1. Update version number in config.json file
+1. Update version number in `config.json` file
 
     ```
     "version": "1.0.1"
     ```
-1. Update version number in appcast.xml file
+1. Update version number in `appcast.xml` file
 
     ```
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -21,7 +21,7 @@
 1. Run pack.rb script
 
     ```
-    ./pack.rb
+    ruby pack.rb
     ```
 
 1. You're all set!
