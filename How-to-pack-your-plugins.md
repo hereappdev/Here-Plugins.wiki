@@ -18,7 +18,7 @@
     </rss>
     ```
 
-1. Run pack.rb script
+1. Run `pack.rb` script
 
     ```
     ruby pack.rb
