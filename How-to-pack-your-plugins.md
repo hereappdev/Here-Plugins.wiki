@@ -25,3 +25,11 @@
     ```
 
 1. You're all set!
+
+````
+ruby pack.rb -help
+    -a, --all                        Pack all plugins
+    -p, --Plugin path                Plugin path to be packed
+    -h, --help                       Display this screen
+    -v, --[no-]verbose               Run verbosely
+````
