@@ -12,7 +12,7 @@
     <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
     <channel>
         <item>
-        <enclosure url="https://raw.githubusercontent.com/hereappdev/Here-Plugins/master/downloads/app.here.emptyTrash.js.hereplugin" sparkle:version="1.0.1"/>
+        <enclosure url="https://github.com/hereappdev/Here-Plugins/blob/master/source/app.here.emptyTrash.js.hereplugin" sparkle:version="1.0.1"/>
         </item>
     </channel>
     </rss>
