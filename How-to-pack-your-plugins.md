@@ -3,7 +3,7 @@
 1. Update version number in `config.json` file
 
     ```
-    "version": "1.0.1"
+    "version": "1.0.0"
     ```
 1. Update version number in `appcast.xml` file
 
