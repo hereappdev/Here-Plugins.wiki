@@ -21,7 +21,7 @@
 1. Run `pack.rb` script
 
     ```
-    ruby pack.rb
+    ruby pack.rb -p ./source/app.here.debug
     ```
 
 1. You're all set!
