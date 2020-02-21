@@ -2,12 +2,12 @@
 
 1. Update version number in `config.json` file
 
-    ```
+    ```xml
     "version": "1.0.0"
     ```
-1. Update version number in `appcast.xml` file
+2. Update version number in `appcast.xml` file -> `sparkle:version="1.0.0"`
 
-    ```
+    ```xml
     <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
     <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
     <channel>
@@ -18,15 +18,17 @@
     </rss>
     ```
 
-1. Run `pack.rb` script
+3. Run `pack.rb` script for plugin `app.here.emptytrash`
 
-    ```
+    ```console
     ruby pack.rb -p ./source/app.here.emptytrash
     ```
 
-1. You're all set!
+4. You're all set!
 
-````
+----
+
+````console
 ruby pack.rb -help
     -a, --all                        Pack all plugins
     -p, --Plugin path                Plugin path to be packed
