@@ -12,16 +12,16 @@
     <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
     <channel>
         <item>
-        <enclosure url="https://plugins.herecdn.com/downloads/app.here.emptytrash.hereplugin" sparkle:version="1.0.0"/>
+        <enclosure url="https://plugins.herecdn.com/downloads/Empty-Trash.hereplugin" sparkle:version="1.0.0"/>
         </item>
     </channel>
     </rss>
     ```
 
-3. Run `pack.rb` script for plugin `app.here.emptytrash`
+3. Run `pack.rb` script for plugin `Empty-Trash`
 
     ```console
-    ruby pack.rb -p ./source/app.here.emptytrash
+    ruby pack.rb -p ./source/Empty-Trash
     ```
 
 4. You're all set!
