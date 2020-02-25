@@ -1,0 +1,88 @@
+### Getting Started
+
+Here App uses [JavaScript](https://javascript.com/) for plugin development.
+
+To get started creating a new plugin, follow the steps below.
+
+1. Navigate to the Here Plugin directory. Menu: `[Debug] > [Reveal Plugins in Finder]`
+2. Create a new directory and name it after the plugin (e.g. **Plugin-Example**).
+3. Create new files like the tree below.
+
+You can also use [Here Plugin Generator](https://github.com/FriendsOfHere/plugin-generator) to create plugins.
+
+### Plugin Basics
+
+A Here plugin is a folder with those file inside.
+
+```JAVA
+├── Plugin-Example		// Plugin Example
+    ├── config.json		// Plugin Configurations
+    ├── index.js		// Main Script
+    ├── appcast.xml		// Checking for Updates 
+    ├── icon.png		// Plugin Icon
+    ├── License			// License File （e.g MIT License）
+    └── info.md			// Plugin Information (e.g. Introduction, Readme, etc.)
+```
+
+#### ./config.json
+
+```json
+{
+   "name": "Plugin Example",
+   "identifier": "author.pluginexample",
+   "version": "1.0.0",
+   "description": "This is an example plugin for Here.",
+   "icon": "icon.png",
+   "createdBy": "author",
+   "website": "https://example.com",
+   "appcast": "https://plugins.herecdn.com/source/Plugin-Example/appcast.xml",
+   "script": "index.js",
+   "defaultCategory": "favs",
+   "displayOn": [
+      "mini"
+   ]
+}
+```
+
+#### ./index.js
+
+```js
+here.onLoad(() => {
+    here.setMiniWindow({ title: "Hello World!" })
+})
+```
+
+#### ./appcast.xml
+
+`sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from `config.json`
+
+```json
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" 
+    xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+    <channel>
+        <item>
+            <enclosure url="https://plugins.herecdn.com/downloads/Plugin-Example.hereplugin" sparkle:version="1.0.0"/>
+        </item>
+    </channel>
+</rss>
+```
+
+#### ./icon.png
+
+Image size `200x200`, support alpha transparency.
+
+#### ./info.md
+
+Support [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax)
+
+```json
+This is my first plugin for Here.
+
+**How to Use**
+
+1.
+2.
+3.
+```
+
