@@ -72,9 +72,10 @@ XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` fr
 
 Square image with size `200x200`, support alpha transparency `PNG`
 
-Example:
-![icon.png](http://c1.herecdn.com/source/Weather/icon.png)
-![icon.png](http://c1.herecdn.com/source/App-Store-Ranking/icon.png)
+Example:  
+
+<a href="https://plugins.herecdn.com/source/Weather/icon.png">![icon.png](https://plugins.herecdn.com/source/Weather/icon.png)</a>
+<a href="https://plugins.herecdn.com/source/App-Store-Ranking/icon.png">![icon.png](https://plugins.herecdn.com/source/App-Store-Ranking/icon.png)</a>
 
 ### ./LICENSE.md
 
