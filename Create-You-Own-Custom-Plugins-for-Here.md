@@ -70,7 +70,7 @@ XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` fr
 
 ### ./icon.png
 
-Square image with size `200x200`, support alpha transparency `PNG`
+Square image with size `200x200`, support alpha transparency `PNG`.
 
 Example:  
 
