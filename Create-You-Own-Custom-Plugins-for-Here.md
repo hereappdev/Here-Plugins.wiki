@@ -1,4 +1,4 @@
-### Getting Started
+## Getting Started
 
 Here App uses [JavaScript](https://javascript.com/) for plugin development.
 
@@ -10,21 +10,21 @@ To get started creating a new plugin, follow the steps below.
 
 You can also use [Here Plugin Generator](https://github.com/FriendsOfHere/plugin-generator) to create plugins.
 
-### Plugin Basics
+## Plugin Basics
 
 A Here plugin is a folder with those file inside.
 
-```JAVA
-├── Plugin-Example		// Plugin Example
-    ├── config.json		// Plugin Configurations
-    ├── index.js		// Main Script
-    ├── appcast.xml		// Checking for Updates 
-    ├── icon.png		// Plugin Icon
-    ├── LICENSE.md		// License File （e.g MIT License）
-    └── info.md			// Plugin Information (e.g. Introduction, Readme, etc.)
+```php
+├── Plugin-Example	// Plugin Example
+    ├── config.json	// Plugin Configurations
+    ├── index.js	// Main Script
+    ├── appcast.xml	// Checking for Updates 
+    ├── icon.png	// Plugin Icon
+    ├── LICENSE.md	// License File （e.g MIT License）
+    └── info.md		// Plugin Information (e.g. Introduction, Readme, etc.)
 ```
 
-#### ./config.json
+### ./config.json
 
 ```json
 {
@@ -44,7 +44,7 @@ A Here plugin is a folder with those file inside.
 }
 ```
 
-#### ./index.js
+### ./index.js
 
 ```js
 here.onLoad(() => {
@@ -52,7 +52,7 @@ here.onLoad(() => {
 })
 ```
 
-#### ./appcast.xml
+### ./appcast.xml
 
 XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from `config.json`
 
@@ -68,7 +68,7 @@ XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` fr
 </rss>
 ```
 
-#### ./icon.png
+### ./icon.png
 
 Square image with size `200x200`, support alpha transparency `PNG`
 
@@ -76,11 +76,15 @@ Example:
 ![icon.png](http://c1.herecdn.com/source/Weather/icon.png)
 ![icon.png](http://c1.herecdn.com/source/App-Store-Ranking/icon.png)
 
-#### ./info.md
+### ./LICENSE.md
+
+Published under the [MIT License](https://github.com/hereappdev/Here-Plugins/blob/master/LICENSE.md)
+
+### ./info.md
 
 Support [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax)
 
-```json
+```markdown
 This is my first plugin for Here.
 
 **How to Use**
