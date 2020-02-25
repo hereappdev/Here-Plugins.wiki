@@ -2,6 +2,9 @@
 
 Here App uses [JavaScript](https://javascript.com/) for plugin development.
 
+* Dev Doc: [https://doc.here.app](https://doc.here.app)
+* [Submit Your Plugins into Offical Github Repo](https://github.com/hereappdev/Here-Plugins/wiki/Submit-Your-Plugins-into-Offical-Github-Repo)
+
 To get started creating a new plugin, follow the steps below.
 
 1. Navigate to the Here Plugin directory. Menu: `[Debug] > [Reveal Plugins in Finder]`
