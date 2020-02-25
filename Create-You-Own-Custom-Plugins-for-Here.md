@@ -15,7 +15,7 @@ You can also use [Here Plugin Generator](https://github.com/FriendsOfHere/plugin
 
 ## Plugin Basics
 
-A Here plugin is a folder with those file inside.
+A Here plugin includes those file inside.
 
 ```php
 ├── Plugin-Example	// Plugin Example
@@ -98,3 +98,4 @@ This is my first plugin for Here.
 3. At last..
 ```
 
+Now, everything is here!
