@@ -20,7 +20,7 @@ A Here plugin is a folder with those file inside.
     ├── index.js		// Main Script
     ├── appcast.xml		// Checking for Updates 
     ├── icon.png		// Plugin Icon
-    ├── License			// License File （e.g MIT License）
+    ├── LICENSE.md		// License File （e.g MIT License）
     └── info.md			// Plugin Information (e.g. Introduction, Readme, etc.)
 ```
 
@@ -54,7 +54,7 @@ here.onLoad(() => {
 
 #### ./appcast.xml
 
-`sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from `config.json`
+XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from `config.json`
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -70,7 +70,7 @@ here.onLoad(() => {
 
 #### ./icon.png
 
-Image size `200x200`, support alpha transparency.
+Square image with size `200x200`, support alpha transparency `PNG`
 
 Example:
 ![icon.png](http://c1.herecdn.com/source/Weather/icon.png)
