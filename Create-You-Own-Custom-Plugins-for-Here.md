@@ -2,7 +2,7 @@
 
 Here App uses [JavaScript](https://javascript.com/) for plugin development.
 
-* Dev Doc: [https://doc.here.app](https://doc.here.app)
+* Docs: [https://doc.here.app](https://doc.here.app)
 * [Submit Your Plugins into Offical Github Repo](https://github.com/hereappdev/Here-Plugins/wiki/Submit-Your-Plugins-into-Offical-Github-Repo)
 
 To get started creating a new plugin, follow the steps below.
@@ -57,7 +57,7 @@ here.onLoad(() => {
 
 ### ./appcast.xml
 
-XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from `config.json`
+XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from [config.json](#configjson)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
