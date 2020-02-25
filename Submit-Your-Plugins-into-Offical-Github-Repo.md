@@ -4,10 +4,10 @@
 
 Pack Example: 
 
-* Folder: **./Source/Plugin-Example/**
-* Pack file **./Downloads/Plugin-Example.hereplugin**
+* Folder: `./Source/Plugin-Example/`
+* Pack file `./Downloads/`**Plugin-Example.hereplugin**
 
-Update version number in [config.json](https://github.com/hereappdev/Here-Plugins/wiki/Create-You-Own-Custom-Plugins-for-Here#configjson) file.
+1. Update version number in [config.json](https://github.com/hereappdev/Here-Plugins/wiki/Create-You-Own-Custom-Plugins-for-Here#configjson) file.
 
 ```xml
 "version": "1.0.1"
@@ -32,16 +32,16 @@ Update version number in [config.json](https://github.com/hereappdev/Here-Plugin
 ruby pack.rb -p ./source/Plugin-Example
 ```
 
-4. Now you get `Plugin-Example.hereplugin` under `./Source/`
+4. Now you get new version of `Plugin-Example.hereplugin` under `./Downloads/`
 
 ----
 
 ````console
 ruby pack.rb -help
-    -a, --all                        Pack all plugins
-    -p, --Plugin path                Plugin path to be packed
-    -h, --help                       Display this screen
-    -v, --[no-]verbose               Run verbosely
+    -a, --all                        // Pack all plugins
+    -p, --Plugin path                // Plugin path to be packed
+    -h, --help                       // Display this screen
+    -v, --[no-]verbose               // Run verbosely
 ````
 
 ## Submit Your Plugins into Offical Github Repo
@@ -96,6 +96,8 @@ git branch newfeature
 # Switch to your new branch
 git checkout newfeature
 ```
+
+Now, [Create You Own Custom Plugins for Here](https://github.com/hereappdev/Here-Plugins/wiki/Create-You-Own-Custom-Plugins-for-Here#configjson) whatever changes you want to.
 
 ## Submitting a Pull Request
 
