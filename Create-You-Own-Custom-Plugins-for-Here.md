@@ -57,7 +57,8 @@ here.onLoad(() => {
 
 ### ./appcast.xml
 
-XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from [config.json](#configjson)
+XML content `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from [config.json](#configjson).  
+Change the version number when you release a new version of your plugin.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
