@@ -1,6 +1,6 @@
 ## Pack your plugin into .hereplugin file.
 
-`.hereplugin` equal to `.zip` rename, you can unzip .hereplugin file.
+`.hereplugin` is equal to `.zip`, you can rename and unzip .hereplugin file.
 
 Pack Example: 
 
