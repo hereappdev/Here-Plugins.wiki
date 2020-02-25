@@ -56,7 +56,7 @@ here.onLoad(() => {
 
 `sparkle:version="1.0.0"` should be equal to `"version": "1.0.0"` from `config.json`
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" 
     xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
@@ -72,6 +72,10 @@ here.onLoad(() => {
 
 Image size `200x200`, support alpha transparency.
 
+Example:
+![icon.png](http://c1.herecdn.com/source/Weather/icon.png)
+![icon.png](http://c1.herecdn.com/source/App-Store-Ranking/icon.png)
+
 #### ./info.md
 
 Support [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax)
@@ -81,8 +85,8 @@ This is my first plugin for Here.
 
 **How to Use**
 
-1.
-2.
-3.
+1. First..
+2. Then..
+3. At last..
 ```
 
