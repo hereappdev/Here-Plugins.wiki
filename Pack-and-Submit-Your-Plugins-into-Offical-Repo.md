@@ -97,7 +97,7 @@ git branch newfeature
 git checkout newfeature
 ```
 
-Now, [Create You Own Custom Plugins for Here](https://github.com/hereappdev/Here-Plugins/wiki/Create-You-Own-Custom-Plugins-for-Here#configjson) whatever changes you want to.
+Now, you can do whatever changes you want to.
 
 ## Submitting a Pull Request
 
