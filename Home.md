@@ -6,7 +6,7 @@ Here 是一款全新的 macOS 效率工具，提供丰富的插件，简单快�
 * Telegram Group: @HereApp
 
 ### 关于 Beta
-Here 目前正在小范围内测，邀请各位 Ver 一起来玩，期待各位 Geek 的效率玩法和创意脑洞。
+Here 目前正在小范围内测，邀请大家一起来玩，期待各位 Geek 的效率玩法和创意脑洞。
 
 ### 特性
 
