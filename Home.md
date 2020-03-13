@@ -3,7 +3,7 @@
 Here 是一款全新的 macOS 效率工具，提供丰富的插件，简单快捷的界面，把原本频繁琐碎的操作更加直观、实时、集中地呈现给大家。
 * 官网：https://here.app
 * Github 插件库：https://github.com/hereappdev/Here-Plugins
-* Telegram Group: @HereApp
+* Telegram Group: @[HereApp](https://t.me/HereApp)
 
 ### 关于 Beta
 Here 目前正在小范围内测，邀请大家一起来玩，期待各位 Geek 的效率玩法和创意脑洞。
