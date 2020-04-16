@@ -24,7 +24,7 @@ A Here plugin includes those file inside.
     ├── appcast.xml	// Checking for Updates 
     ├── icon.png	// Plugin Icon
     ├── LICENSE.md	// License File （e.g MIT License）
-    └── info.md		// Plugin Information (e.g. Introduction, Readme, etc.)
+    └── ReadMe.md	// Plugin Information (e.g. Introduction, Readme, etc.)
 ```
 
 ### ./config.json
@@ -85,7 +85,7 @@ Example:
 
 Published under the [MIT License](https://github.com/hereappdev/Here-Plugins/blob/master/LICENSE.md)
 
-### ./info.md
+### ./ReadMe.md
 
 Support [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax)
 
