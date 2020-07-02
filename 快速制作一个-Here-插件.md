@@ -11,7 +11,7 @@ Here App 使用 [JavaScript](https://javascript.com/) 作为插件的开发语�
 2. 新建文件夹，重命名项目名。 (如：**Plugin-Example**).
 3. 在此文件夹内创建一下文件即可。
 
-你也可以使用脚手架工具 [Here Plugin Generator](https://github.com/FriendsOfHere/plugin-generator) 来生成插件。
+你也可以使用脚手架工具 [Here Plugin Generator](https://github.com/FriendsOfHere/plugin-generator) 来生成自己的插件。
 
 ## 插件目录：
 
@@ -24,7 +24,7 @@ Here App 使用 [JavaScript](https://javascript.com/) 作为插件的开发语�
     ├── appcast.xml	// 用于检测插件更新装填
     ├── icon.png	// 插件图标
     ├── LICENSE.md	// 授权协议（如：MIT 开源授权）
-    └── info.md		// 插件说明文档 (如：插件介绍，使用说明等)
+    └── README.md		// 插件说明文档 (如：插件介绍，使用说明等)
 ```
 
 ### ./config.json
@@ -84,7 +84,7 @@ XML 文件中 `sparkle:version="1.0.0"` 的版本号应该与 [config.json](#con
 
 所有插件基于 [MIT License](https://github.com/hereappdev/Here-Plugins/blob/master/LICENSE.md) 开源
 
-### ./info.md
+### ./README.md
 
 介绍文档支持使用 [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax) 语法
 
