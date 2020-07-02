@@ -85,7 +85,7 @@ Example:
 
 Published under the [MIT License](https://github.com/hereappdev/Here-Plugins/blob/master/LICENSE.md)
 
-### ./ReadMe.md
+### ./README.md
 
 Support [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax)
 
