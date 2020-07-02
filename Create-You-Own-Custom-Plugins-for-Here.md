@@ -11,7 +11,7 @@ To get started creating a new plugin, follow the steps below.
 2. Create a new directory and name it after the plugin (e.g. **Plugin-Example**).
 3. Create new files like the tree below.
 
-You can also use [Here Plugin Generator](https://github.com/FriendsOfHere/plugin-generator) to create plugins.
+You can also use [Here Plugin Generator](https://github.com/FriendsOfHere/plugin-generator) to create unofficial plugins.
 
 ## Plugin Basics
 
@@ -24,7 +24,7 @@ A Here plugin includes those file inside.
     ├── appcast.xml	// Checking for Updates 
     ├── icon.png	// Plugin Icon
     ├── LICENSE.md	// License File （e.g MIT License）
-    └── ReadMe.md	// Plugin Information (e.g. Introduction, Readme, etc.)
+    └── README.md	// Plugin Information (e.g. Introduction, Readme, etc.)
 ```
 
 ### ./config.json
