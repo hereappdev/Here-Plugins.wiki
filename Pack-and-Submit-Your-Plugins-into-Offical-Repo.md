@@ -1,11 +1,6 @@
-## Pack your plugin into .hereplugin file.
+## Pack your plugins and release
 
-`.hereplugin` is equal to `.zip`, you can rename and unzip .hereplugin file.
-
-Pack Example: 
-
-* Folder: `./Source/Plugin-Example/`
-* Pack file `./Downloads/`**Plugin-Example.hereplugin**
+Example Folder: `./Source/Plugin-Example/`
 
 1. Update version number in [config.json](https://github.com/hereappdev/Here-Plugins/wiki/Create-You-Own-Custom-Plugins-for-Here#configjson) file.
 
@@ -26,81 +21,36 @@ Pack Example:
 </rss>
 ```
 
-3. Run `pack.rb` script for plugin `Plugin-Example`
+3. Export your plugin into .hereplugin file.
 
-```shell
-ruby pack.rb -p ./source/Plugin-Example
-```
+<img width=50% src=https://user-images.githubusercontent.com/46374620/88453561-b5498080-ce9a-11ea-8da8-761dea631fd5.png>
 
-4. Now you get new version of `Plugin-Example.hereplugin` under `./Downloads/`
-
-----
-
-````console
-ruby pack.rb -help
-    -a, --all                        // Pack all plugins
-    -p, --Plugin path                // Plugin path to be packed
-    -h, --help                       // Display this screen
-    -v, --[no-]verbose               // Run verbosely
-````
+4. Now you can release `Plugin-Example.hereplugin`
 
 ## Submit Your Plugins into Offical Github Repo
 
-### 1. Creating a Fork
+### Add your plugin info into [all.json](https://github.com/hereappdev/Here-Plugins/blob/master/all.json)
+https://github.com/hereappdev/Here-Plugins/blob/master/all.json
 
-Fork [Here-Plugins](https://github.com/hereappdev/Here-Plugins) repo.
+Example:
 
-```shell
-# Clone your fork to your local machine
-git clone git@github.com:hereappdev/Here-Plugins.git
-```
-
-
-### 2. Keeping Your Fork Up to Date
-
-```shell
-# Add 'upstream' repo to list of remotes
-git remote add upstream https://github.com/hereappdev/Here-Plugins.git
-
-# Verify the new remote named 'upstream'
-git remote -v
-```
-
-Whenever you want to update your fork with the latest upstream changes, you'll need to first fetch the upstream repo's branches and latest commits to bring them into your repository:
-
-```shell
-# Fetch from upstream remote
-git fetch upstream
-
-# View all branches, including those from upstream
-git branch -va
-```
-
-Now, checkout your own master branch and merge the upstream repo's master branch:
-
-```shell
-# Checkout your master branch and merge upstream
-git checkout master
-git merge upstream/master
-```
-
-## Doing Your Work
-
-```shell
-# Checkout the master branch - you want your new branch to come from master
-git checkout master
-
-# Create a new branch named newfeature (give your branch its own simple informative name)
-git branch newfeature
-
-# Switch to your new branch
-git checkout newfeature
+```json
+{
+    "name": "App Center Analytics",
+    "identifier": "app.here.appcenteranalytics",
+    "description": "Show analytics from Visual Studio App Center",
+    "createdBy": "Here",
+    "website": "https://here.app",
+    "repository": "https://github.com/hereappdev/Here-Official-Plugins/tree/master/source/App-Center-Analytics",
+    "labels": ["productivity", "analytics"],
+    "releases": [
+        {
+            "tags": false,
+            "download": "https://github.com/hereappdev/Here-Official-Plugins/raw/master/downloads/App-Center-Analytics.hereplugin",
+            "hereVersion": "1.0.1"
+        }
+    ]
+},
 ```
 
 Now, you can do whatever changes you want to.
-
-## Submitting a Pull Request
-
-https://github.com/hereappdev/Here-Plugins/pulls
-
-
