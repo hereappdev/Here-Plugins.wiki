@@ -23,6 +23,7 @@ Here App 使用 [JavaScript](https://javascript.com/) 作为插件的开发语�
     ├── index.js	// Main Script
     ├── appcast.xml	// 用于检测插件更新装填
     ├── icon.png	// 插件图标
+    ├── menuBarIcon.png	// Menu bar 图标
     ├── LICENSE.md	// 授权协议（如：MIT 开源授权）
     └── README.md		// 插件说明文档 (如：插件介绍，使用说明等)
 ```
@@ -80,6 +81,15 @@ XML 文件中 `sparkle:version="1.0.0"` 的版本号应该与 [config.json](#con
 <a href="https://plugins.herecdn.com/source/Weather/icon.png">![icon.png](https://plugins.herecdn.com/source/Weather/icon.png)</a>
 <a href="https://plugins.herecdn.com/source/App-Store-Ranking/icon.png">![icon.png](https://plugins.herecdn.com/source/App-Store-Ranking/icon.png)</a>
 
+### ./menuBarIcon.png
+
+Menu bar Icon 必须使用 `60x54` 的纯黑色图片，支持透明 `PNG` 格式
+
+范图片： 
+
+<a href="https://plugins.herecdn.com/source/Weather/menuBarIcon.png">![icon.png](https://plugins.herecdn.com/source/Weather/menuBarIcon.png)</a>
+<a href="https://plugins.herecdn.com/source/App-Store-Ranking/menuBarIcon.png">![icon.png](https://plugins.herecdn.com/source/App-Store-Ranking/menuBarIcon.png)</a>
+
 ### ./LICENSE.md
 
 所有插件基于 [MIT License](https://github.com/hereappdev/Here-Plugins/blob/master/LICENSE.md) 开源
@@ -89,9 +99,11 @@ XML 文件中 `sparkle:version="1.0.0"` 的版本号应该与 [config.json](#con
 介绍文档支持使用 [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax) 语法
 
 ```markdown
-这是我的第一个 Here 插件。
+# 插件名称
 
-**使用说明**
+> 这是我的第一个 Here 插件。
+
+## 使用说明
 
 1. 首先，
 2. 然后，
