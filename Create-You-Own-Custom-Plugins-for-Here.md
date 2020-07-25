@@ -23,6 +23,7 @@ A Here plugin includes those file inside.
     ├── index.js	// Main Script
     ├── appcast.xml	// Checking for Updates 
     ├── icon.png	// Plugin Icon
+    ├── menuBarIcon.png	// menuBar Icon
     ├── LICENSE.md	// License File （e.g MIT License）
     └── README.md	// Plugin Information (e.g. Introduction, Readme, etc.)
 ```
@@ -81,6 +82,15 @@ Example:
 <a href="https://plugins.herecdn.com/source/Weather/icon.png">![icon.png](https://plugins.herecdn.com/source/Weather/icon.png)</a>
 <a href="https://plugins.herecdn.com/source/App-Store-Ranking/icon.png">![icon.png](https://plugins.herecdn.com/source/App-Store-Ranking/icon.png)</a>
 
+### ./menuBarIcon.png
+
+Black color image with size `60x54`, support alpha transparency `PNG`.
+
+Example:  
+
+<a href="https://plugins.herecdn.com/source/Weather/menuBarIcon.png">![icon.png](https://plugins.herecdn.com/source/Weather/menuBarIcon.png)</a>
+<a href="https://plugins.herecdn.com/source/App-Store-Ranking/menuBarIcon.png">![icon.png](https://plugins.herecdn.com/source/App-Store-Ranking/menuBarIcon.png)</a>
+
 ### ./LICENSE.md
 
 Published under the [MIT License](https://github.com/hereappdev/Here-Plugins/blob/master/LICENSE.md)
@@ -90,9 +100,11 @@ Published under the [MIT License](https://github.com/hereappdev/Here-Plugins/blo
 Support [Markdown: Syntax](https://daringfireball.net/projects/markdown/syntax)
 
 ```markdown
-This is my first plugin for Here.
+# Plugin Name
 
-**How to Use**
+> This is my first plugin for Here.
+
+## How to Use
 
 1. First..
 2. Then..
